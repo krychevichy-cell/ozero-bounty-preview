@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="uk" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Турніри — Озеро BOUNTY</title>
+  <meta name="description" content="Турніри BOUNTY: дати, регламенти, запис і протоколи змагань." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    :root {
+      --limestone: #F2EFE9;
+      --travertine: #E7E2D7;
+      --pine-night: #131715;
+      --ink: #181A19;
+      --stone-muted: #4A4740;
+      --hairline: #D5CFC3;
+      --hairline-dark: #28302C;
+      --crimson: #C41E2A;
+    }
+    body {
+      background-color: var(--limestone);
+      color: var(--ink);
+      font-family: 'Manrope', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+    }
+    .font-editorial {
+      font-family: 'Cormorant Garamond', 'Iowan Old Style', 'Palatino Linotype', Georgia, serif;
+      font-variant-numeric: lining-nums tabular-nums;
+      font-feature-settings: "lnum" 1, "tnum" 1;
+    }
+    .kicker {
+      font-size: 12px;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+    .field-label {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #4A4740;
+      letter-spacing: 0.02em;
+    }
+    @keyframes heroBreath {
+      0% { transform: scale(1.0); }
+      100% { transform: scale(1.04); }
+    }
+    .hero-zoom { animation: heroBreath 26s ease-out forwards; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.3; }
+    }
+    .live-dot { animation: pulseDot 2.2s infinite ease-in-out; }
+
+    .gallery-frame { overflow: hidden; }
+    .gallery-frame img {
+      transition: transform 1.0s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .gallery-frame:hover img {
+      transform: scale(1.035);
+    }
+
+    .editorial-link {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding-bottom: 4px;
+      border-bottom: 1.5px solid currentColor;
+      transition: opacity 0.25s ease, gap 0.25s ease;
+    }
+    .editorial-link:hover {
+      opacity: 0.72;
+      gap: 0.7rem;
+    }
+
+    dialog::backdrop {
+      background: rgba(19, 23, 21, 0.72);
+      backdrop-filter: blur(4px);
+    }
+    details.duel-rule > summary { list-style: none; }
+    details.duel-rule > summary::-webkit-details-marker { display: none; }
+    details.duel-rule .duel-plus { transition: transform 0.22s ease, color 0.22s ease; }
+    details.duel-rule[open] .duel-plus { transform: rotate(45deg); color: #C41E2A; }
+  </style>
+</head>
+<body class="antialiased selection:bg-[#C41E2A] selection:text-white">
+
+  <header id="site-header" class="fixed top-0 inset-x-0 z-50 transition-all duration-500 text-white">
+    <div class="max-w-[1360px] mx-auto px-4 sm:px-8 xl:px-10 h-[72px] flex items-center justify-between gap-3 sm:gap-6">
+      <a href="../" class="flex items-center shrink-0 whitespace-nowrap">
+        <span class="text-[14px] sm:text-[16px] font-bold tracking-[0.16em] sm:tracking-[0.22em] uppercase leading-none">
+          ОЗЕРО BOUNTY
+        </span>
+      </a>
+
+      <nav class="hidden xl:flex items-center gap-7 text-[13px] font-medium tracking-[0.06em] whitespace-nowrap">
+        <a href="../#sanctuary" class="opacity-90 hover:opacity-100 transition">Про водойму</a>
+        <a href="../#map-booking" class="opacity-90 hover:opacity-100 transition">Карта секторів</a>
+        <a href="../#cabins" class="opacity-90 hover:opacity-100 transition">Будиночки</a>
+        <a href="./" aria-current="page" class="border-b-2 border-[#C41E2A] pb-1 -mb-1.5">Турніри</a>
+        <a href="../#bait-shop" class="opacity-90 hover:opacity-100 transition">Корм у сектор</a>
+        <a href="../#certificates" class="opacity-90 hover:opacity-100 transition">Сертифікати</a>
+        <a href="../#route" class="opacity-90 hover:opacity-100 transition">Маршрут</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5 sm:gap-4 shrink-0">
+        <a href="tel:+380983869700" class="hidden md:inline-block text-[13px] font-semibold tracking-[0.03em] opacity-90 hover:opacity-100 whitespace-nowrap tabular-nums">
+          098 386 97 00
+        </a>
+
+        <a id="header-cta" href="../#map-booking" class="px-3.5 py-2 sm:px-5 sm:py-2.5 text-[12px] sm:text-[12.5px] font-semibold tracking-[0.09em] uppercase border border-white/65 hover:bg-white hover:text-[#131715] transition-all duration-300 whitespace-nowrap">
+          Забронювати
+        </a>
+
+        <button onclick="document.getElementById('mobile-menu-dialog').showModal()" aria-label="Відкрити меню" class="xl:hidden w-10 h-10 border border-current/45 flex items-center justify-center text-sm shrink-0">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ВЕРХ СТОРІНКИ -->
+  <section class="relative bg-[#131715] text-white overflow-hidden">
+    <img src="img/ozero-svitanok.jpg" alt="" class="absolute inset-0 w-full h-full object-cover object-[center_42%]" />
+    <div class="absolute inset-0 bg-gradient-to-t from-[#111513]/90 via-[#111513]/45 to-[#111513]/55"></div>
+    <div class="relative max-w-[1360px] mx-auto px-4 sm:px-8 xl:px-10 pt-[168px] pb-14 lg:pt-[232px] lg:pb-20">
+      <h1 class="font-editorial font-normal text-[52px] sm:text-6xl lg:text-[78px] leading-[1.02] tracking-[-0.01em]">Турніри <span class="italic">BOUNTY</span></h1>
+      <p class="mt-5 text-[17px] sm:text-[18px] text-white/95 max-w-[46ch] leading-relaxed">Дати, регламенти, запис і протоколи всіх наших змагань.</p>
+      <div class="mt-8 flex flex-wrap gap-x-7 gap-y-3 text-white">
+        <a href="#sezon-2027" class="editorial-link">Сезон 2027</a>
+        <a href="#rezultaty" class="editorial-link">Результати</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- СЕЗОН 2027: новий турнір = новий рядок -->
+  <section id="sezon-2027" class="scroll-mt-[72px] py-16 lg:py-24">
+    <div class="max-w-[1360px] mx-auto px-4 sm:px-8 xl:px-10">
+      <h2 class="font-editorial text-4xl sm:text-5xl font-normal leading-[1.08] pb-6 border-b-2 border-[#181A19]">Сезон 2027</h2>
+      <div>
+        <article class="grid grid-cols-1 md:grid-cols-12 gap-x-8 gap-y-4 py-9 lg:py-11 ">
+          <div class="md:col-span-3">
+            <div class="font-editorial text-[30px] lg:text-[34px] leading-none text-[#181A19]">Квітень 2027</div>
+            <div class="text-[14px] text-[#4A4740] mt-2.5">Перший тур у перші два тижні квітня</div>
+          </div>
+          <div class="md:col-span-6">
+            <h3 class="font-editorial text-[30px] lg:text-[34px] leading-[1.08] text-[#181A19]"><a href="1-na-1/" class="hover:text-[#C41E2A] transition">BOUNTY Один на Один</a></h3>
+            <p class="text-[16px] text-[#3A3832] leading-[1.65] mt-3 max-w-[58ch]">Всеукраїнський турнір з флет-методу: дуелі на виліт. Пари складаються за місцем проживання, водойму суперники обирають самі, а четверо фіналістів з’їжджаються на Озеро BOUNTY.</p>
+          </div>
+          <div class="md:col-span-3 flex flex-col items-start gap-5 md:items-end md:text-right">
+            <div class="text-[14.5px] text-[#181A19] leading-[1.65]">Внесок 1 000 грн<br />Призовий фонд 50% внесків</div>
+            <a href="1-na-1/" class="px-5 py-3 bg-[#C41E2A] hover:bg-[#A61722] text-white text-[12.5px] font-semibold tracking-[0.07em] uppercase transition whitespace-nowrap">Сторінка турніру →</a>
+          </div>
+        </article>
+        <article class="grid grid-cols-1 md:grid-cols-12 gap-x-8 gap-y-4 py-9 lg:py-11 border-t border-[#D5CFC3]">
+          <div class="md:col-span-3">
+            <div class="font-editorial text-[30px] lg:text-[34px] leading-none text-[#181A19]">Весна 2027</div>
+            <div class="text-[14px] text-[#4A4740] mt-2.5">Попередній запис команд</div>
+          </div>
+          <div class="md:col-span-6">
+            <h3 class="font-editorial text-[30px] lg:text-[34px] leading-[1.08] text-[#181A19]">Весняний Кубок BOUNTY</h3>
+            <p class="text-[16px] text-[#3A3832] leading-[1.65] mt-3 max-w-[58ch]">Командний залік по зонах (загальна вага + Топ-5 крупних риб). Точні дати та сума внеску оголошуються в офіційному регламенті.</p>
+          </div>
+          <div class="md:col-span-3 flex flex-col items-start gap-5 md:items-end md:text-right">
+            <div class="text-[14.5px] text-[#181A19] leading-[1.65]">До 36 секторів</div>
+            <button type="button" onclick="openTournamentModal('Весняний Кубок BOUNTY 2027')" class="px-5 py-3 border border-[#BDB5A6] hover:border-[#181A19] text-[#181A19] text-[12.5px] font-semibold tracking-[0.07em] uppercase transition whitespace-nowrap">Залишити заявку →</button>
+          </div>
+        </article>
+        <article class="grid grid-cols-1 md:grid-cols-12 gap-x-8 gap-y-4 py-9 lg:py-11 border-t border-[#D5CFC3]">
+          <div class="md:col-span-3">
+            <div class="font-editorial text-[30px] lg:text-[34px] leading-none text-[#181A19]">Літо 2027</div>
+            <div class="text-[14px] text-[#4A4740] mt-2.5">Попередній запис команд</div>
+          </div>
+          <div class="md:col-span-6">
+            <h3 class="font-editorial text-[30px] lg:text-[34px] leading-[1.08] text-[#181A19]">Літній Кубок BOUNTY</h3>
+            <p class="text-[16px] text-[#3A3832] leading-[1.65] mt-3 max-w-[58ch]">Головна літня спортивна подія на всіх 37 секторах водойми з окремими добовими номінаціями Big Fish Короп та Big Fish Амур.</p>
+          </div>
+          <div class="md:col-span-3 flex flex-col items-start gap-5 md:items-end md:text-right">
+            <div class="text-[14.5px] text-[#181A19] leading-[1.65]">Усі 37 секторів</div>
+            <button type="button" onclick="openTournamentModal('Літній Кубок BOUNTY 2027')" class="px-5 py-3 border border-[#BDB5A6] hover:border-[#181A19] text-[#181A19] text-[12.5px] font-semibold tracking-[0.07em] uppercase transition whitespace-nowrap">Залишити заявку →</button>
+          </div>
+        </article>
+        <article class="grid grid-cols-1 md:grid-cols-12 gap-x-8 gap-y-4 py-9 lg:py-11 border-t border-[#D5CFC3]">
+          <div class="md:col-span-3">
+            <div class="font-editorial text-[30px] lg:text-[34px] leading-none text-[#181A19]">Вересень 2027</div>
+            <div class="text-[14px] text-[#4A4740] mt-2.5">Формат Big Fish</div>
+          </div>
+          <div class="md:col-span-6">
+            <h3 class="font-editorial text-[30px] lg:text-[34px] leading-[1.08] text-[#181A19]">7 Крупних Риб BOUNTY</h3>
+            <p class="text-[16px] text-[#3A3832] leading-[1.65] mt-3 max-w-[58ch]">Полювання на найбільших трофеїв озера за сімома найважчими рибами команди.</p>
+          </div>
+          <div class="md:col-span-3 flex flex-col items-start gap-5 md:items-end md:text-right">
+            <div class="text-[14.5px] text-[#181A19] leading-[1.65]">До 37 команд</div>
+            <button type="button" onclick="openTournamentModal('7 Крупних Риб BOUNTY 2027')" class="px-5 py-3 border border-[#BDB5A6] hover:border-[#181A19] text-[#181A19] text-[12.5px] font-semibold tracking-[0.07em] uppercase transition whitespace-nowrap">Залишити заявку →</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- РЕЗУЛЬТАТИ: протоколи завершених турнірів -->
+  <section id="rezultaty" class="scroll-mt-[72px] bg-[#131715] text-[#F2EFE9] py-16 lg:py-24">
+    <div class="max-w-[1360px] mx-auto px-4 sm:px-8 xl:px-10">
+      <div class="flex flex-wrap items-end justify-between gap-5">
+        <h2 class="font-editorial text-4xl sm:text-5xl font-normal leading-[1.08]">Результати</h2>
+        <a href="../#tournaments" class="editorial-link text-white">Рекорди водойми →</a>
+      </div>
+      <!-- ВКЛАДКА 2: 100% ТОЧНИЙ ОФІЦІЙНИЙ ПРОТОКОЛ ОСІННЬОГО КУБКА (GOLD FISH · ENJOY · LUCKY) -->
+      <div class="mt-12">
+        <div class="flex flex-wrap items-baseline justify-between gap-4 pb-6 border-b border-[#28302C]">
+          <div>
+            <div class="text-[13px] font-semibold text-[#A8AEA9]">Офіційний підсумковий протокол (залік за сумою балів «Вага + Топ-5» у зонах)</div>
+            <h3 class="font-editorial text-3xl sm:text-4xl text-white mt-1">Осінній Кубок BOUNTY · 16–18.10.2026</h3>
+          </div>
+          <div class="flex flex-wrap gap-6 text-[13.5px] text-[#EAE5DB]">
+            <span>Загальний вилов: <strong class="text-white">1 233,370 кг</strong></span>
+            <span>Спіймано риб: <strong class="text-white">276 шт</strong></span>
+            <span>Big Fish короп: <strong class="text-white">15,580 кг</strong></span>
+          </div>
+        </div>
+
+        <div class="overflow-x-auto mt-2">
+          <table class="w-full text-left text-[14.5px]">
+            <thead class="text-[12.5px] font-semibold text-[#A8AEA9] border-b border-[#28302C]">
+              <tr>
+                <th class="py-4 pr-4">Місце</th>
+                <th class="py-4 pr-4">Команда</th>
+                <th class="py-4 pr-4">Сектор і зона</th>
+                <th class="py-4 pr-4">Риб</th>
+                <th class="py-4 pr-4">Топ-5 риб</th>
+                <th class="py-4 pr-4">Big Fish</th>
+                <th class="py-4 pr-4">Бали</th>
+                <th class="py-4 text-right">Загальна вага</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-[#28302C] tabular-nums">
+              <tr>
+                <td class="py-4 pr-4 font-semibold text-white">I місце · Абсолют</td>
+                <td class="py-4 pr-4 font-semibold text-white">Gold Fish</td>
+                <td class="py-4 pr-4 text-[#B5BAB5]">Сектор №13 (B2 · Зона B)</td>
+                <td class="py-4 pr-4">26 шт</td>
+                <td class="py-4 pr-4">55,385 кг</td>
+                <td class="py-4 pr-4">15,580 кг</td>
+                <td class="py-4 pr-4 text-[#EAE5DB]">2 б.</td>
+                <td class="py-4 text-right font-editorial text-2xl sm:text-3xl text-white">160,745 кг</td>
+              </tr>
+              <tr>
+                <td class="py-4 pr-4 font-medium text-[#EAE5DB]">II місце</td>
+                <td class="py-4 pr-4 font-semibold text-white">Enjoy</td>
+                <td class="py-4 pr-4 text-[#B5BAB5]">Сектор №31 (C6 · Зона C)</td>
+                <td class="py-4 pr-4">10 шт</td>
+                <td class="py-4 pr-4">41,260 кг</td>
+                <td class="py-4 pr-4">11,070 кг</td>
+                <td class="py-4 pr-4 text-[#EAE5DB]">3 б.</td>
+                <td class="py-4 text-right font-editorial text-2xl sm:text-3xl text-white">59,230 кг</td>
+              </tr>
+              <tr>
+                <td class="py-4 pr-4 font-medium text-[#EAE5DB]">III місце</td>
+                <td class="py-4 pr-4 font-semibold text-white">Lucky</td>
+                <td class="py-4 pr-4 text-[#B5BAB5]">Сектор №6 (A5 · Зона A)</td>
+                <td class="py-4 pr-4">10 шт</td>
+                <td class="py-4 pr-4">40,905 кг</td>
+                <td class="py-4 pr-4">10,540 кг</td>
+                <td class="py-4 pr-4 text-[#EAE5DB]">5 б.</td>
+                <td class="py-4 text-right font-editorial text-2xl sm:text-3xl text-white">63,075 кг</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="mt-8 flex flex-wrap items-center justify-between gap-4">
+          <span class="text-[13.5px] text-[#A8AEA9]">Big Fish 1-ї доби: команда Stryi — короп 12,830 кг (Сектор №25 / B10). Найбільший вилов у Зоні A: Fishka — 109,720 кг (41 риба, Сектор №3).</span>
+          <a href="https://ozero.bounty.fish/result_details.php?id=1" target="_blank" class="editorial-link text-white">
+            Відкрити повну таблицю турніру →
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="bg-[#131715] text-[#A8AEA9] border-t border-[#28302C] py-16 text-[14px]">
+    <div class="max-w-[1360px] mx-auto px-4 sm:px-8 xl:px-10 grid grid-cols-1 md:grid-cols-12 gap-10">
+      <div class="md:col-span-4 space-y-3">
+        <div class="text-[15px] font-bold tracking-[0.22em] uppercase text-white">ОЗЕРО BOUNTY</div>
+        <p class="leading-relaxed max-w-xs text-[14px]">
+          Спортивна коропова водойма триразових чемпіонів світу. Львівська область, Яворівський район, с. Воля-Старицька.
+        </p>
+      </div>
+
+      <div class="md:col-span-3 space-y-2.5">
+        <div class="text-[13px] font-semibold uppercase tracking-[0.1em] text-white mb-3">Водойма</div>
+        <div><a href="../#map-booking" class="hover:text-white transition">Інтерактивна карта 37 секторів</a></div>
+        <div><a href="../#cabins" class="hover:text-white transition">Еко-будиночки та альтанки</a></div>
+        <div><a href="https://ozero.bounty.fish/page.php?key=rules" class="hover:text-white transition">Спортивні правила водойми</a></div>
+        <div><a href="https://ozero.bounty.fish/page.php?key=faq" class="hover:text-white transition">Часті запитання (FAQ)</a></div>
+      </div>
+
+      <div class="md:col-span-3 space-y-2.5">
+        <div class="text-[13px] font-semibold uppercase tracking-[0.1em] text-white mb-3">Екосистема BOUNTY</div>
+        <div><a href="https://bounty.fish" target="_blank" class="text-[#F2EFE9] hover:underline">Інтернет-магазин bounty.fish (UA) ↗</a></div>
+        <div><a href="https://pl.bounty.fish" target="_blank" class="hover:text-white transition">Магазин pl.bounty.fish (Polska) ↗</a></div>
+        <div><a href="https://www.facebook.com/Krichevichi/" target="_blank" class="hover:text-white transition">Facebook · Академія рибалки ↗</a></div>
+        <div><a href="./" class="hover:text-white transition">Турніри BOUNTY</a></div>
+        <div><a href="../#tournaments" class="hover:text-white transition">Рекорди водойми</a></div>
+      </div>
+
+      <div class="md:col-span-2 space-y-2.5">
+        <div class="text-[13px] font-semibold uppercase tracking-[0.1em] text-white mb-3">Адміністрація</div>
+        <div class="font-editorial text-2xl text-white tabular-nums"><a href="tel:+380983869700">098 386 97 00</a></div>
+        <div><a href="mailto:ozero@bounty.fish" class="hover:text-white transition">ozero@bounty.fish</a></div>
+        <div class="pt-3 text-[12.5px] text-[#7D847F]">© 2024–2027 Озеро BOUNTY</div>
+      </div>
+    </div>
+  </footer>
+
+  <dialog id="action-modal" class="bg-[#F2EFE9] text-[#181A19] max-w-lg w-[calc(100%-1.5rem)] p-6 sm:p-8 border border-[#CFC8B9] shadow-2xl">
+    <div class="flex items-start justify-between gap-4 pb-4 border-b border-[#D5CFC3]">
+      <div>
+        <div id="am-kicker" class="text-[12.5px] font-semibold text-[#C41E2A]">Перевірка замовлення</div>
+        <h3 id="am-title" class="font-editorial text-3xl text-[#181A19] mt-0.5">Підтвердження бронювання</h3>
+      </div>
+      <button onclick="document.getElementById('action-modal').close()" aria-label="Закрити вікно" class="w-9 h-9 border border-[#CFC8B9] hover:border-[#181A19] text-sm flex items-center justify-center">✕</button>
+    </div>
+    <div id="am-body" class="py-5 text-[14.5px] text-[#4A4740] space-y-3"></div>
+    <div class="pt-4 border-t border-[#D5CFC3] flex justify-end gap-3">
+      <button onclick="document.getElementById('action-modal').close()" class="px-5 py-2.5 border border-[#BDB5A6] text-[13px] font-semibold text-[#181A19]">Закрити</button>
+      <a id="am-primary-link" href="https://ozero.bounty.fish" class="px-6 py-2.5 bg-[#C41E2A] hover:bg-[#A61722] text-white text-[13px] font-semibold tracking-[0.06em] uppercase">Перейти до оплати →</a>
+    </div>
+  </dialog>
+
+  <dialog id="mobile-menu-dialog" class="bg-[#131715] text-[#F2EFE9] max-w-sm w-[calc(100%-2rem)] p-7 border border-[#28302C] shadow-2xl">
+    <div class="flex items-center justify-between pb-5 border-b border-[#28302C]">
+      <span class="text-[14px] font-bold tracking-[0.22em] uppercase">ОЗЕРО BOUNTY</span>
+      <button onclick="document.getElementById('mobile-menu-dialog').close()" aria-label="Закрити меню" class="w-9 h-9 border border-[#38423D] text-sm flex items-center justify-center">✕</button>
+    </div>
+    <nav class="py-6 flex flex-col gap-4 font-editorial text-[26px]">
+      <a href="../#sanctuary" onclick="document.getElementById('mobile-menu-dialog').close()">Про водойму</a>
+      <a href="../#map-booking" onclick="document.getElementById('mobile-menu-dialog').close()">Карта 37 секторів</a>
+      <a href="../#cabins" onclick="document.getElementById('mobile-menu-dialog').close()">Будиночки та альтанки</a>
+      <a href="./">Турніри</a>
+      <a href="../#tournaments" onclick="document.getElementById('mobile-menu-dialog').close()">Рекорди водойми</a>
+      <a href="../#bait-shop" onclick="document.getElementById('mobile-menu-dialog').close()">Корм у сектор</a>
+      <a href="../#certificates" onclick="document.getElementById('mobile-menu-dialog').close()">Подарункові сертифікати</a>
+      <a href="../#route" onclick="document.getElementById('mobile-menu-dialog').close()">Маршрут через Шкло</a>
+    </nav>
+    <div class="pt-4 border-t border-[#28302C] flex items-center justify-between text-[13.5px] text-[#A8AEA9]">
+      <a href="tel:+380983869700" class="text-white font-semibold tabular-nums">+38 (098) 386-97-00</a>
+      <span>Воля-Старицька</span>
+    </div>
+  </dialog>
+
+  <script>
+    const headerEl = document.getElementById('site-header');
+    const ctaEl = document.getElementById('header-cta');
+    function syncHeader() {
+      if (window.scrollY > 56) {
+        headerEl.className = 'fixed top-0 inset-x-0 z-50 transition-all duration-500 bg-[#F2EFE9]/95 backdrop-blur-md text-[#181A19] border-b border-[#D5CFC3]';
+        ctaEl.className = 'px-3.5 py-2 sm:px-5 sm:py-2.5 text-[12px] sm:text-[12.5px] font-semibold tracking-[0.09em] uppercase bg-[#C41E2A] text-white border border-[#C41E2A] hover:bg-[#A61722] transition-all duration-300 whitespace-nowrap';
+      } else {
+        headerEl.className = 'fixed top-0 inset-x-0 z-50 transition-all duration-500 text-white';
+        ctaEl.className = 'px-3.5 py-2 sm:px-5 sm:py-2.5 text-[12px] sm:text-[12.5px] font-semibold tracking-[0.09em] uppercase border border-white/65 hover:bg-white hover:text-[#131715] transition-all duration-300 whitespace-nowrap';
+      }
+    }
+    window.addEventListener('scroll', syncHeader, { passive: true });
+    syncHeader();
+
+    function openTournamentModal(cupName) {
+      document.getElementById('am-kicker').textContent = 'Спортивний сезон 2027';
+      document.getElementById('am-title').textContent = cupName;
+      document.getElementById('am-body').innerHTML = `
+        <p>Попередній запис команд на сезон 2027 відкритий через адміністратора турнірів Озера BOUNTY. Щойно офіційний регламент із точними датами та сумою внеску буде опубліковано, Ваша команда отримає повідомлення першою.</p>
+        <div class="p-4 bg-white border border-[#D5CFC3] text-[#181A19] font-semibold">
+          Телефон організатора кубків: <a href="tel:+380983869700" class="underline">+38 (098) 386-97-00</a>
+        </div>
+      `;
+      document.getElementById('am-primary-link').textContent = 'Усі події на ozero.bounty.fish →';
+      document.getElementById('am-primary-link').href = 'https://ozero.bounty.fish/events.php';
+      document.getElementById('action-modal').showModal();
+    }
+
+    document.querySelectorAll('dialog').forEach(dlg => {
+      dlg.addEventListener('click', (e) => {
+        const r = dlg.getBoundingClientRect();
+        const inside = r.top <= e.clientY && e.clientY <= r.bottom && r.left <= e.clientX && e.clientX <= r.right;
+        if (!inside) dlg.close();
+      });
+    });
+  </script>
+</body>
+</html>
