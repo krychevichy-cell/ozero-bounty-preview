@@ -49,15 +49,15 @@
 
   <!-- Верхня навігаційна смуга -->
   <header class="bg-white border-b border-[#D5CFC3] sticky top-0 z-30">
-    <div class="max-w-[1380px] mx-auto px-4 sm:px-8 py-3.5 flex flex-wrap items-center justify-between gap-4">
-      <div class="flex items-center gap-3">
-        <span class="inline-block w-2.5 h-2.5 rounded-full bg-[#C41E2A]"></span>
-        <div>
-          <div class="text-[11.5px] font-bold uppercase tracking-[0.08em] text-[#C41E2A]">Жива тестова симуляція турніру · 64 учасники</div>
-          <div class="font-bold text-[17px] text-[#141615]">Всеукраїнський турнір «BOUNTY Один на Один» — Гео-жеребкування та Telegram-групи</div>
+    <div class="max-w-[1380px] mx-auto px-4 sm:px-8 py-3 flex flex-wrap xl:flex-nowrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3 min-w-0">
+        <span class="inline-block w-2.5 h-2.5 rounded-full bg-[#C41E2A] shrink-0"></span>
+        <div class="min-w-0">
+          <div class="text-[11px] font-bold uppercase tracking-[0.08em] text-[#C41E2A]">Жива тестова симуляція турніру · 64 учасники</div>
+          <div class="font-bold text-[16px] text-[#141615] truncate">Всеукраїнський турнір «BOUNTY Один на Один» — Гео-жеребкування та Telegram-групи</div>
         </div>
       </div>
-      <div class="flex flex-wrap items-center gap-2.5">
+      <div class="flex flex-wrap items-center gap-2.5 shrink-0">
         <button type="button" onclick="rerunLiveDraw()" class="px-4 py-2 bg-[#141615] hover:bg-[#2B302D] text-white text-[12.5px] font-semibold uppercase tracking-[0.05em] transition">
           🔄 Пережеребкувати 64 учасники наживо
         </button>
@@ -167,7 +167,7 @@
       </div>
 
       <!-- Права колонка: інтерактивний макет Telegram-групи обраної пари -->
-      <div class="lg:col-span-5 lg:sticky lg:top-20">
+      <div class="lg:col-span-5 lg:sticky lg:top-[84px]">
         <div class="bg-white border-2 border-[#141615] shadow-lg overflow-hidden">
           <!-- Шапка Telegram -->
           <div class="bg-[#2481CC] text-white px-5 py-3.5 flex items-center justify-between gap-3">
@@ -211,7 +211,7 @@
           <h2 class="font-editorial text-3xl font-semibold text-[#141615]">Повний список 64 зареєстрованих учасників</h2>
           <p class="text-[14px] text-[#4A4740]">Реалістична база заявок із містами та спортивними комерційними водоймами, які вказали учасники</p>
         </div>
-        <input id="search-input" type="search" oninput="renderAll64Table()" placeholder="Пошук за містом, прізвищем або водоймою..." class="w-full sm:w-80 h-[40px] px-3.5 bg-[#F7F5F0] border border-[#C5BEB0] text-[14px] outline-none focus:border-[#141615]" />
+        <input id="search-input" type="search" oninput="renderAll64Table()" placeholder="Пошук за містом, прізвищем або водоймою..." class="w-full sm:w-96 h-[40px] px-3.5 bg-[#F7F5F0] border border-[#C5BEB0] text-[14px] outline-none focus:border-[#141615]" />
       </div>
       <div class="overflow-x-auto mt-4">
         <table class="w-full text-left border-collapse text-[14px]">
