@@ -252,7 +252,7 @@
         <div class="flex items-center gap-2 whitespace-nowrap">
           <span class="w-2 h-2 rounded-full bg-[#C41E2A] live-dot"></span>
           <span>Флет-турнір <strong class="text-[#181A19]">«Один на Один»</strong> (внесок 1 000 грн)</span>
-          <a href="#tournaments" onclick="switchTourTab('duel1v1')" class="underline underline-offset-4 text-[#C41E2A] hover:text-[#181A19] font-semibold ml-0.5">
+          <a href="#duel1v1" class="underline underline-offset-4 text-[#C41E2A] hover:text-[#181A19] font-semibold ml-0.5">
             Регламент →
           </a>
         </div>
@@ -762,9 +762,9 @@
   <!-- 5. ТЕМНА ЛІСОВА НІЧ (#131715): ЗАЛ СЛАВИ ТА ОФІЦІЙНІ ПРОТОКОЛИ ТУРНІРІВ -->
   <section id="tournaments" class="bg-[#131715] text-[#F2EFE9] py-20 lg:py-32 reveal">
     <div class="max-w-[1360px] mx-auto px-4 sm:px-8 xl:px-10">
-      <div class="flex flex-col xl:flex-row xl:items-end justify-between gap-7 pb-8 border-b border-[#28302C]">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 pb-8 border-b border-[#28302C]">
         <div class="max-w-xl">
-          <div class="kicker text-[#A8AEA9]">Спортивна арена · Офіційні регламенти · Рекорди водойми</div>
+          <div class="kicker text-[#A8AEA9]">Спортивна арена · Офіційні протоколи · Рекорди водойми</div>
           <h2 class="font-editorial text-4xl sm:text-5xl font-normal leading-[1.08] mt-3">
             Зал Слави та <span class="italic">турніри BOUNTY</span>
           </h2>
@@ -774,10 +774,10 @@
           <button onclick="switchTourTab('hall')" id="ttab-hall" class="pb-2.5 border-b-2 border-[#C41E2A] text-white">Рекорди водойми</button>
           <button onclick="switchTourTab('live')" id="ttab-live" class="pb-2.5 border-b-2 border-transparent text-[#9FA5A0] hover:text-white">Осінній Кубок (Протокол)</button>
           <button onclick="switchTourTab('reg2027')" id="ttab-reg2027" class="pb-2.5 border-b-2 border-transparent text-[#9FA5A0] hover:text-white">Сезон кубків 2027</button>
-          <button onclick="switchTourTab('duel1v1')" id="ttab-duel1v1" class="pb-2.5 border-b-2 border-transparent text-[#9FA5A0] hover:text-white inline-flex items-center gap-2">
+          <a href="#duel1v1" class="pb-2.5 border-b-2 border-transparent text-[#EAE5DB] hover:text-white inline-flex items-center gap-2">
             <span class="w-1.5 h-1.5 rounded-full bg-[#C41E2A] live-dot"></span>
-            Флет-турнір «Один на Один»
-          </button>
+            Флет-турнір «Один на Один» ↓
+          </a>
         </div>
       </div>
 
@@ -938,299 +938,285 @@
             <button onclick="openTournamentModal('7 Крупних Риб BOUNTY 2027')" class="editorial-link text-white">Залишити заявку →</button>
           </div>
         </div>
+      </div>
+    </div>
+  </section>
 
-        <!-- Картка-анонс всеукраїнського дуельного турніру всередині календаря 2027 -->
-        <div class="md:col-span-3 mt-4 md:mt-10 pt-8 border-t border-[#28302C] flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-          <div class="max-w-2xl">
-            <div class="text-[12.5px] font-semibold text-[#E06C75]">Новий всеукраїнський формат 2027 · Внесок 1 000 грн · Сітка 64 спортсмени</div>
-            <h3 class="font-editorial text-3xl sm:text-4xl text-white mt-1.5">Флет-фідер «BOUNTY Один на Один» (Вся Україна → Фінал на Озері BOUNTY)</h3>
-            <p class="text-[14px] text-[#B5BAB5] leading-relaxed mt-2">
-              Індивідуальні дуелі 1 на 1 на виліт: у кожному раунді система ставить поруч найближчих за місцем проживання учасників на зручній для обох водоймі, а 4 фіналісти розіграють головний титул наживо на Озері BOUNTY.
-            </p>
+  <!-- 5-Б. ОКРЕМА СВІТЛА ВИСОКОКОНТРАСТНА СЕКЦІЯ: РЕГЛАМЕНТ ТУРНІРУ «BOUNTY ОДИН НА ОДИН» (БІЛИЙ АРКУШ + КРУПНИЙ ЧОРНИЙ ШРИФТ) -->
+  <section id="duel1v1" class="bg-[#F7F5F0] text-[#141615] py-16 lg:py-24 border-b border-[#D5CFC3]">
+    <div class="max-w-[1220px] mx-auto px-4 sm:px-8">
+
+      <!-- Шапка розділу -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 border-b border-[#D5CFC3]">
+        <div class="max-w-2xl">
+          <div class="kicker text-[#C41E2A]">Офіційний регламент · Чистий Flat Method Feeder · Плей-оф 1 на 1</div>
+          <h2 class="font-editorial text-4xl sm:text-5xl text-[#141615] font-normal leading-[1.08] mt-2.5">
+            Всеукраїнський турнір <span class="italic">«BOUNTY Один на Один»</span>
+          </h2>
+          <p class="text-[16px] text-[#3A3832] leading-[1.7] mt-3.5">
+            Кубкові дуелі один проти одного по всій Україні: у кожному раунді суперники підбираються за географічною близькістю проживання й зустрічаються на зручній для обох водоймі, а четвірка фіналістів розігрує титул наживо на Озері BOUNTY.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3.5 shrink-0">
+          <a href="bounty-1v1-reglament-2027.docx" download="Регламент BOUNTY Один на Один 2027.docx" class="px-5 py-3.5 bg-white border border-[#BDB5A6] hover:border-[#141615] text-[#141615] text-[13px] font-semibold tracking-[0.06em] uppercase transition whitespace-nowrap">
+            Завантажити Word (.docx) ↓
+          </a>
+          <button onclick="openDuelSignupModal()" class="px-6 py-3.5 bg-[#C41E2A] hover:bg-[#A61722] text-white text-[13px] font-semibold tracking-[0.07em] uppercase transition whitespace-nowrap">
+            Подати заявку · 1 000 грн →
+          </button>
+        </div>
+      </div>
+
+      <!-- 4 білі картки паспорта турніру -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-8">
+        <div class="bg-white border border-[#DCD6CA] p-5 sm:p-6">
+          <div class="text-[12.5px] font-semibold text-[#5C584F] uppercase tracking-[0.05em]">Турнірна сітка</div>
+          <div class="font-editorial text-4xl text-[#141615] font-medium mt-1 whitespace-nowrap">64 дуелянти</div>
+          <div class="text-[14px] text-[#3A3832] leading-snug mt-2">Підбір пар за географічною близькістю проживання без жорстких квот по областях</div>
+        </div>
+        <div class="bg-white border border-[#DCD6CA] p-5 sm:p-6">
+          <div class="text-[12.5px] font-semibold text-[#5C584F] uppercase tracking-[0.05em]">Одноразовий внесок</div>
+          <div class="font-editorial text-4xl text-[#C41E2A] font-medium mt-1 whitespace-nowrap">1 000 грн</div>
+          <div class="text-[14px] text-[#3A3832] leading-snug mt-2">Сплачується один раз перед стартом сітки + іменна номерна табличка дуелянта</div>
+        </div>
+        <div class="bg-white border border-[#DCD6CA] p-5 sm:p-6">
+          <div class="text-[12.5px] font-semibold text-[#5C584F] uppercase tracking-[0.05em]">Формат (6 годин)</div>
+          <div class="font-editorial text-4xl text-[#141615] font-medium mt-1 whitespace-nowrap">Only Flat</div>
+          <div class="text-[14px] text-[#3A3832] leading-snug mt-2">1 робоче вудлище, виключно безбороді гачки, годування лише флет-годівницею</div>
+        </div>
+        <div class="bg-white border border-[#DCD6CA] p-5 sm:p-6">
+          <div class="text-[12.5px] font-semibold text-[#5C584F] uppercase tracking-[0.05em]">Гранд-Фінал Чотирьох</div>
+          <div class="font-editorial text-4xl text-[#141615] font-medium mt-1 whitespace-nowrap">Озеро BOUNTY</div>
+          <div class="text-[14px] text-[#3A3832] leading-snug mt-2">2 дні наживо (Сб–Нд) із суддівською колегією, оплаченими секторами та зйомкою фільму</div>
+        </div>
+      </div>
+
+      <!-- Схема 6 етапів на білих картках -->
+      <div class="mt-8">
+        <div class="text-[12.5px] font-bold tracking-[0.08em] uppercase text-[#4A4740] mb-3">
+          Етапи турніру: від найближчої зручної водойми — до фіналу на Озері BOUNTY (64 → 32 → 16 → 8 → 4 → 2 → 1)
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3.5">
+          <div class="p-4 bg-white border border-[#DCD6CA]">
+            <div class="text-[12px] font-bold text-[#6E695F] uppercase">Етап 1 · 1/32 фіналу</div>
+            <div class="font-bold text-[18px] text-[#141615] mt-1">64 → 32 учасники</div>
+            <div class="text-[13.5px] text-[#3A3832] mt-1">Найближчі за проживанням пари на зручній водоймі · 14 днів</div>
           </div>
-          <div class="flex flex-wrap items-center gap-4 shrink-0">
-            <button onclick="switchTourTab('duel1v1')" class="px-5 py-3 border border-[#45504B] hover:border-white text-white text-[12.5px] font-semibold tracking-[0.07em] uppercase transition">
-              Читати регламент →
-            </button>
-            <button onclick="openDuelSignupModal()" class="px-6 py-3 bg-[#C41E2A] hover:bg-[#A61722] text-white text-[12.5px] font-semibold tracking-[0.07em] uppercase transition">
-              Реєстрація · 1 000 грн →
-            </button>
+          <div class="p-4 bg-white border border-[#DCD6CA]">
+            <div class="text-[12px] font-bold text-[#6E695F] uppercase">Етап 2 · 1/16 фіналу</div>
+            <div class="font-bold text-[18px] text-[#141615] mt-1">32 → 16 учасників</div>
+            <div class="text-[13.5px] text-[#3A3832] mt-1">Переможці 1-го етапу за географічною близькістю · 14 днів</div>
+          </div>
+          <div class="p-4 bg-white border border-[#DCD6CA]">
+            <div class="text-[12px] font-bold text-[#6E695F] uppercase">Етап 3 · 1/8 фіналу</div>
+            <div class="font-bold text-[18px] text-[#141615] mt-1">16 → 8 учасників</div>
+            <div class="text-[13.5px] text-[#3A3832] mt-1">8 пар найближчих переможців на зручній водоймі · 14 днів</div>
+          </div>
+          <div class="p-4 bg-white border border-[#DCD6CA]">
+            <div class="text-[12px] font-bold text-[#6E695F] uppercase">Етап 4 · 1/4 фіналу</div>
+            <div class="font-bold text-[18px] text-[#141615] mt-1">8 → 4 фіналісти</div>
+            <div class="text-[13.5px] text-[#3A3832] mt-1">Чвертьфінальні дуелі за вихід у четвірку найкращих · 14 днів</div>
+          </div>
+          <div class="p-4 bg-[#FFF8F8] border-2 border-[#C41E2A] sm:col-span-2 lg:col-span-1">
+            <div class="text-[12px] font-bold text-[#C41E2A] uppercase">Етапи 5–6 · Final Four</div>
+            <div class="font-bold text-[18px] text-[#141615] mt-1">4 → 2 → Чемпіон</div>
+            <div class="text-[13.5px] text-[#141615] mt-1">Сб–Нд на Озері BOUNTY: півфінали 1х1, Фінал 1х1 та матч за 3 місце</div>
           </div>
         </div>
       </div>
 
-      <!-- ВКЛАДКА 4: ПОВНИЙ ОФІЦІЙНИЙ РЕГЛАМЕНТ ВСЕУКРАЇНСЬКОГО ТУРНІРУ З ФЛЕТ-ФІДЕРА «BOUNTY ОДИН НА ОДИН» -->
-      <div id="tpanel-duel1v1" class="hidden mt-12 space-y-12">
-        <!-- Верхній паспорт та дії -->
-        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 pb-8 border-b border-[#28302C]">
-          <div class="max-w-2xl">
-            <div class="text-[12.5px] font-semibold text-[#E06C75] tracking-[0.06em] uppercase">
-              Офіційний регламент · Чистий Flat Method Feeder · Плей-оф 1 на 1
-            </div>
-            <h3 class="font-editorial text-3xl sm:text-5xl text-white mt-2 leading-[1.1]">
-              Всеукраїнський турнір <span class="italic">«BOUNTY Один на Один»</span>
-            </h3>
-            <p class="text-[14.5px] text-[#B5BAB5] leading-relaxed mt-3">
-              Кубкові дуелі один проти одного по всій Україні: у кожному етапі суперники підбираються за географічною близькістю проживання й зустрічаються на зручній для обох водоймі, а четвірка півфіналістів розігрує титул наживо на Озері BOUNTY.
-            </p>
-          </div>
-          <div class="flex flex-wrap items-center gap-3.5 shrink-0">
-            <a href="bounty-1v1-reglament-2027.docx" download="Регламент BOUNTY Один на Один 2027.docx" class="px-5 py-3.5 border border-[#3E4843] hover:border-white text-[#F2EFE9] text-[12.5px] font-semibold tracking-[0.07em] uppercase transition whitespace-nowrap">
-              Завантажити (.docx) ↓
-            </a>
-            <button onclick="openDuelSignupModal()" class="px-6 py-3.5 bg-[#C41E2A] hover:bg-[#A61722] text-white text-[12.5px] font-semibold tracking-[0.08em] uppercase transition whitespace-nowrap">
-              Подати заявку · 1 000 грн →
-            </button>
-          </div>
-        </div>
-
-        <!-- 4 ключові цифри турніру -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-0 lg:divide-x divide-[#28302C]">
-          <div class="lg:px-7 first:lg:pl-0">
-            <div class="text-[12.5px] font-semibold text-[#A8AEA9]">Турнірна сітка плей-оф</div>
-            <div class="font-editorial text-4xl xl:text-[44px] text-white mt-1.5 whitespace-nowrap">64 дуелянти</div>
-            <div class="text-[13.5px] text-[#B5BAB5] mt-2">Підбір пар за географічною близькістю проживання без жорстких квот по областях</div>
-          </div>
-          <div class="lg:px-7">
-            <div class="text-[12.5px] font-semibold text-[#A8AEA9]">Одноразовий внесок</div>
-            <div class="font-editorial text-4xl xl:text-[44px] text-white mt-1.5 whitespace-nowrap">1 000 грн</div>
-            <div class="text-[13.5px] text-[#B5BAB5] mt-2">Сплачується один раз перед стартом сітки + іменна номерна табличка дуелянта</div>
-          </div>
-          <div class="lg:px-7">
-            <div class="text-[12.5px] font-semibold text-[#A8AEA9]">Спортивний стандарт (6 годин)</div>
-            <div class="font-editorial text-4xl xl:text-[44px] text-white mt-1.5 whitespace-nowrap">Only Flat</div>
-            <div class="text-[13.5px] text-[#B5BAB5] mt-2">1 робоче вудлище, виключно безбороді гачки, годування лише флет-годівницею без ліміту корму</div>
-          </div>
-          <div class="lg:px-7 last:lg:pr-0">
-            <div class="text-[12.5px] font-semibold text-[#A8AEA9]">Очний Гранд-Фінал Чотирьох</div>
-            <div class="font-editorial text-4xl xl:text-[44px] text-white mt-1.5 whitespace-nowrap">Озеро BOUNTY</div>
-            <div class="text-[13.5px] text-[#B5BAB5] mt-2">2 дні наживо (Сб–Нд) із суддівською колегією, оплаченими секторами та зйомкою фільму</div>
-          </div>
-        </div>
-
-        <!-- Схема 6 етапів -->
-        <div>
-          <div class="text-[12px] font-semibold tracking-[0.1em] uppercase text-[#A8AEA9] mb-4">
-            Шлях до титулу Чемпіона України «Один на Один» (64 → 32 → 16 → 8 → 4 → 2 → 1)
-          </div>
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3.5">
-            <div class="p-4 bg-[#191F1C] border border-[#28302C]">
-              <div class="text-[12px] font-semibold text-[#A8AEA9]">Етап 1 · 1/32 фіналу</div>
-              <div class="font-editorial text-2xl text-white mt-1">64 → 32 учасники</div>
-              <div class="text-[13px] text-[#B5BAB5] mt-1.5">Найближчі за місцем проживання пари на зручній водоймі · 14 днів</div>
-            </div>
-            <div class="p-4 bg-[#191F1C] border border-[#28302C]">
-              <div class="text-[12px] font-semibold text-[#A8AEA9]">Етап 2 · 1/16 фіналу</div>
-              <div class="font-editorial text-2xl text-white mt-1">32 → 16 учасників</div>
-              <div class="text-[13px] text-[#B5BAB5] mt-1.5">Переможці 1-го етапу за географічною близькістю · вікно 14 днів</div>
-            </div>
-            <div class="p-4 bg-[#191F1C] border border-[#28302C]">
-              <div class="text-[12px] font-semibold text-[#A8AEA9]">Етап 3 · 1/8 фіналу</div>
-              <div class="font-editorial text-2xl text-white mt-1">16 → 8 учасників</div>
-              <div class="text-[13px] text-[#B5BAB5] mt-1.5">8 пар найближчих переможців на зручній для обох водоймі · 14 днів</div>
-            </div>
-            <div class="p-4 bg-[#191F1C] border border-[#28302C]">
-              <div class="text-[12px] font-semibold text-[#A8AEA9]">Етап 4 · 1/4 фіналу</div>
-              <div class="font-editorial text-2xl text-white mt-1">8 → 4 фіналісти</div>
-              <div class="text-[13px] text-[#B5BAB5] mt-1.5">Чвертьфінальні дуелі за вихід у четвірку найкращих · 14 днів</div>
-            </div>
-            <div class="p-4 bg-[#1E1718] border border-[#C41E2A]/70 sm:col-span-2 lg:col-span-1">
-              <div class="text-[12px] font-semibold text-[#E06C75]">Етапи 5–6 · Final Four</div>
-              <div class="font-editorial text-2xl text-white mt-1">4 → 2 → Чемпіон</div>
-              <div class="text-[13px] text-[#EAE5DB] mt-1.5">Сб–Нд на Озері BOUNTY: півфінали 1х1, Фінал 1х1 та матч за 3 місце</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Повний текст Офіційного Регламенту (Розділи 1–12) -->
-        <div class="border-t border-[#28302C] pt-8">
-          <div class="flex flex-wrap items-center justify-between gap-4 pb-5 border-b border-[#28302C]">
-            <div>
-              <h4 class="font-editorial text-2xl sm:text-3xl text-white">Повний офіційний регламент (Розділи 1–12)</h4>
-              <p class="text-[13.5px] text-[#A8AEA9] mt-0.5">Натисніть на розділ для перегляду або розгорніть увесь документ одним кліком</p>
-            </div>
-            <button type="button" onclick="toggleAllDuelRules(this)" data-expanded="false" class="px-4 py-2 border border-[#3E4843] hover:border-white text-[12.5px] font-semibold text-[#EAE5DB] transition">
-              Розгорнути всі 12 розділів
-            </button>
-          </div>
-
-          <div id="duel-rules-accordion" class="divide-y divide-[#28302C]">
-            <!-- Розділ 1 -->
-            <details class="duel-rule" open>
-              <summary class="py-4 cursor-pointer flex items-center justify-between gap-4 text-left hover:text-white">
-                <span class="font-semibold text-[15.5px] text-white">Розділ 1. Загальна концепція та географічний підбір пар</span>
-                <span class="duel-plus text-xl font-light text-[#A8AEA9] shrink-0">+</span>
-              </summary>
-              <div class="pb-5 text-[14px] text-[#C8CDC9] space-y-2.5 leading-relaxed">
-                <p><strong class="text-white">1.1. Формат змагань:</strong> Індивідуальний кубковий турнір на виліт (плей-оф) у форматі прямих дуелей 1 на 1 з лову риби методом Flat Method Feeder за принципом «Піймав — Відпусти» (Catch &amp; Release).</p>
-                <p><strong class="text-white">1.2. Географічний підбір без прив’язки до меж областей:</strong> Турнірна сітка (64 учасники, або кратно 32 / 64 / 128) не має штучних обласних квот, оскільки в різних регіонах кількість спортсменів різна. Після завершення реєстрації система автоматично формує пари 1 на 1 за географічною близькістю місця проживання учасників — так, щоб суперники жили якомога ближче один до одного.</p>
-                <p><strong class="text-white">1.3. Просування по сітці:</strong> У кожному наступному раунді (1/32 → 1/16 → 1/8 → 1/4 фіналу) переможці знову зводяться в пари за принципом найменшої відстані між ними, щоб провести дуель на найближчій зручній для обох учасників водоймі. Чотири переможці 1/4 фіналу виходять до очного Гранд-Фіналу Чотирьох на Озері BOUNTY.</p>
-              </div>
-            </details>
-
-            <!-- Розділ 2 -->
-            <details class="duel-rule">
-              <summary class="py-4 cursor-pointer flex items-center justify-between gap-4 text-left hover:text-white">
-                <span class="font-semibold text-[15.5px] text-white">Розділ 2. Реєстрація та стартовий внесок (1 000 грн)</span>
-                <span class="duel-plus text-xl font-light text-[#A8AEA9] shrink-0">+</span>
-              </summary>
-              <div class="pb-5 text-[14px] text-[#C8CDC9] space-y-2.5 leading-relaxed">
-                <p><strong class="text-white">2.1. Дані для реєстрації:</strong> Для участі спортсмен заповнює заявку, вказуючи своє прізвище та ім’я, номер телефону (з активним Telegram), місто / населений пункт проживання та 1–2 спортивні комерційні водойми, які він пропонує для проведення дуелей.</p>
-                <p><strong class="text-white">2.2. Вікові вимоги:</strong> До участі допускаються спортсмени віком від 18 років, а також юніори 14–17 років за умови постійної присутності на водоймі повнолітнього опікуна протягом усієї дуелі.</p>
-                <p><strong class="text-white">2.3. Реєстраційний внесок:</strong> Одноразовий внесок на весь турнір становить <strong class="text-white">1 000 грн</strong> з учасника. Внесок сплачується один раз перед стартом турнірної сітки. Після формування сітки 1/32 фіналу внесок не повертається.</p>
-                <p><strong class="text-white">2.4. Атрибутика:</strong> Кожен зареєстрований учасник отримує іменний номерний бейдж-табличку дуелянта для обов’язкової фото- та відеофіксації трофеїв.</p>
-              </div>
-            </details>
-
-            <!-- Розділ 3 -->
-            <details class="duel-rule">
-              <summary class="py-4 cursor-pointer flex items-center justify-between gap-4 text-left hover:text-white">
-                <span class="font-semibold text-[15.5px] text-white">Розділ 3. Вибір зручної водойми, оплата 50/50 та узгодження дати</span>
-                <span class="duel-plus text-xl font-light text-[#A8AEA9] shrink-0">+</span>
-              </summary>
-              <div class="pb-5 text-[14px] text-[#C8CDC9] space-y-2.5 leading-relaxed">
-                <p><strong class="text-white">3.1. Офіційний чат пари:</strong> Після оголошення пар Організатор створює в Telegram індивідуальний чат матчу: <em>Учасник А + Учасник Б + Координатор турніру</em>. Усні домовленості поза цим чатом офіційної сили не мають.</p>
-                <p><strong class="text-white">3.2. Вибір водойми:</strong> Дуелі проводяться на спортивних або комерційних водоймах України з наявністю цільової мирної риби (короп, амур, карась, лящ). Водойма підбирається так, щоб розташування та доїзд були максимально зручними для обох учасників з урахуванням наявних водойм у їхніх або сусідніх областях. За взаємною згодою пара може обрати будь-яку комерційну водойму, повідомивши про це Координатора в чаті.</p>
-                <p><strong class="text-white">3.3. Відкритий жереб водойми в чаті пари:</strong> Якщо протягом 48 годин учасники не узгодили водойму самостійно, між двома запропонованими зручними водоймами Координатор проводить відкрите жеребкування прямо в Telegram-чаті пари за допомогою вбудованого системного кубика Telegram (випадкове число від 1 до 6 генерує сервер Telegram, що унеможливлює будь-яке втручання): Координатор фіксує повідомленням умову <em>«1, 2, 3 — Водойма А; 4, 5, 6 — Водойма Б»</em> і кидає в чат системний кубик. Результат є остаточним.</p>
-                <p><strong class="text-white">3.4. Узгодження дати та «Дефолтна неділя»:</strong> У перші 48 годин один учасник пропонує щонайменше 3 дати в межах 14-денного вікна раунду (мінімум 2 з них — вихідні), а суперник обирає одну або пропонує зустрічні. Якщо за 96 годин дату не узгоджено — автоматично призначається <strong class="text-white">«Дефолтний день раунду»: остання неділя етапу</strong> (прибуття о 06:30, підготовка 07:00–08:00, лов 08:00–14:00). Неявка без підтвердженого форс-мажору — технічна поразка (0:1), а дисциплінований учасник проходить далі.</p>
-                <p><strong class="text-white">3.5. Оплата секторів:</strong> На етапах 1/32–1/4 фіналу кожен учасник оплачує свій сектор самостійно (50/50) за тарифами обраної водойми. На Гранд-Фіналі Чотирьох на Озері BOUNTY сектори повністю надає Організатор.</p>
-              </div>
-            </details>
-
-            <!-- Розділ 4 -->
-            <details class="duel-rule">
-              <summary class="py-4 cursor-pointer flex items-center justify-between gap-4 text-left hover:text-white">
-                <span class="font-semibold text-[15.5px] text-white">Розділ 4. Жереб секторів («Ти ділиш — я вибираю») та заборона тренувань</span>
-                <span class="duel-plus text-xl font-light text-[#A8AEA9] shrink-0">+</span>
-              </summary>
-              <div class="pb-5 text-[14px] text-[#C8CDC9] space-y-2.5 leading-relaxed">
-                <p><strong class="text-white">4.1. Заборона тренувань і загодовування:</strong> З моменту затвердження водойми в чаті пари і до дня дуелі обом учасникам (та третім особам у їхніх інтересах) суворо заборонено рибалити, тренуватися або підгодовувати сектори на цій водоймі.</p>
-                <p><strong class="text-white">4.2. Рівноцінна пара секторів:</strong> Обираються два сусідні рівноцінні сектори на рівній ділянці берега з відстанню між місцями лову від <strong class="text-white">12 до 30 метрів</strong>. Крайні кутові сектори та сектори впритул до дамби/межі водойми виключаються (якщо є інші вільні пари секторів).</p>
-                <p><strong class="text-white">4.3. Чесний вибір місця:</strong> Перед входом у сектори підкидається монетка. Переможець монетки обирає одне з двох прав: <em>а)</em> назвати пару сусідніх вільних секторів — тоді суперник сам обирає, в який із них сісти (лівий чи правий); або <em>б)</em> віддати вибір пари секторів супернику, а собі залишити вибір лівого чи правого сектора.</p>
-                <p><strong class="text-white">4.4. Межі сектора та глядачі:</strong> Закидання, годування та виведення риби — суворо в межах свого сектора перпендикулярно до берега. У секторі дозволена присутність не більше однієї сторонньої особи без права будь-якої фізичної допомоги (дозволена лише допомога зі зйомкою відео під час зважування).</p>
-              </div>
-            </details>
-
-            <!-- Розділ 5 -->
-            <details class="duel-rule">
-              <summary class="py-4 cursor-pointer flex items-center justify-between gap-4 text-left hover:text-white">
-                <span class="font-semibold text-[15.5px] text-white">Розділ 5. Регламент часу поєдинку та промір дна</span>
-                <span class="duel-plus text-xl font-light text-[#A8AEA9] shrink-0">+</span>
-              </summary>
-              <div class="pb-5 text-[14px] text-[#C8CDC9] space-y-2.5 leading-relaxed">
-                <p><strong class="text-white">5.1. Таймінг дуелі (світловий день):</strong> <strong class="text-white">60 хвилин</strong> (за взаємною згодою до старту — до 90 хв) на підготовку місця, замішування корму та промір дна виключно маркерним грузиком (без корму й без маркерного поплавка під час туру) → <strong class="text-white">6 годин 00 хвилин</strong> чистого часу лову (за короткого світлового дня восени/навесні за рішенням Координатора на весь раунд — 5 годин) → до 30 хвилин на підписання протоколу та відправку звіту.</p>
-                <p><strong class="text-white">5.2. Дотримання комендантської години:</strong> Старт призначається так, щоб дуель разом зі зборами гарантовано завершилася не пізніше ніж за 3 години до початку комендантської години у відповідній області.</p>
-              </div>
-            </details>
-
-            <!-- Розділ 6 -->
-            <details class="duel-rule">
-              <summary class="py-4 cursor-pointer flex items-center justify-between gap-4 text-left hover:text-white">
-                <span class="font-semibold text-[15.5px] text-white">Розділ 6. Вимоги до снастей та монтажу (Чистий Flat Method Feeder)</span>
-                <span class="duel-plus text-xl font-light text-[#A8AEA9] shrink-0">+</span>
-              </summary>
-              <div class="pb-5 text-[14px] text-[#C8CDC9] space-y-2.5 leading-relaxed">
-                <p><strong class="text-white">6.1. Одне робоче вудлище:</strong> Одночасно у воді — лише <strong class="text-white">одне (1) фідерне або пікерне вудлище</strong> довжиною до 4,30 м (14 ft) із гнучкою вершинкою (квівертипом) як єдиним сигналізатором клювання. Електронні сигналізатори, свінгери, поплавки та дзвіночки заборонені. Кількість запасних вудлищ на березі не обмежена.</p>
-                <p><strong class="text-white">6.2. Годівниця In-line:</strong> Дозволені виключно відкриті плоскі методні годівниці (Flat Method Feeder) у безпечному ковзному монтажі <strong class="text-white">In-line</strong> без верхніх стопорів (при обриві риба вільно звільняється від годівниці). Класичні сітчасті кошики, пружини, грузила-«бомби» та поплавкові оснастки заборонені.</p>
-                <p><strong class="text-white">6.3. Жилка, шок-лідер та повідець:</strong> Основна волосінь — моножилка (плетений шнур як основна волосінь заборонений). Для силових дальніх закидів дозволений конусний моно або плетений шок-лідер до 10 м (якщо це дозволено правилами водойми) та безпечний лідкор без свинцевого осердя. Матеріал повідця — м’який плетений повідцевий матеріал або моножилка.</p>
-                <p><strong class="text-white">6.4. Виключно безбороді гачки та волосяний монтаж:</strong> На всіх етапах турніру дозволяється лише <strong class="text-white">один одинарний безбородий гачок</strong> (використання гачків із борідкою або мікроборідкою суворо заборонено). Насадка кріпиться <strong class="text-white">виключно на волосяному монтажі</strong> (волос, багнет/штекер, силіконове кільце); насаджування на жало гачка заборонено.</p>
-              </div>
-            </details>
-
-            <!-- Розділ 7 -->
-            <details class="duel-rule">
-              <summary class="py-4 cursor-pointer flex items-center justify-between gap-4 text-left hover:text-white">
-                <span class="font-semibold text-[15.5px] text-white">Розділ 7. Підгодовування та насадки (Стандарт «ONLY FLAT»)</span>
-                <span class="duel-plus text-xl font-light text-[#A8AEA9] shrink-0">+</span>
-              </summary>
-              <div class="pb-5 text-[14px] text-[#C8CDC9] space-y-2.5 leading-relaxed">
-                <p><strong class="text-white">7.1. Годування тільки флет-годівницею:</strong> Протягом усієї дуелі подача корму у воду здійснюється виключно робочою флет-годівницею на робочому вудлищі (об’єм корму не обмежується). <strong class="text-white">Спомби, ракети, сподові вудлища, кобри, рогатки, закидання куль рукою, ПВА-сітки/пакети/нитки, кораблики та дрони — суворо заборонені.</strong></p>
-                <p><strong class="text-white">7.2. Заборона ехолотів:</strong> Будь-які ехолоти (зокрема Deeper), підводні камери та маркерні поплавки у воді заборонені як під час підготовки, так і під час туру.</p>
-                <p><strong class="text-white">7.3. Насадки та прикормка:</strong> Дозволені метод-мікси, стік-мікси, пелетс, ліквіди, вафтерси, поп-апи, бойли, зернові та штучні насадки. <strong class="text-white">Повністю заборонені живі й тваринні компоненти</strong> (опариш, пінка, мотиль, хробак, кастер, живець, філе риби) як на гачку, так і в кормі.</p>
-              </div>
-            </details>
-
-            <!-- Розділ 8 -->
-            <details class="duel-rule">
-              <summary class="py-4 cursor-pointer flex items-center justify-between gap-4 text-left hover:text-white">
-                <span class="font-semibold text-[15.5px] text-white">Розділ 8. Безпека риби та залікові види</span>
-                <span class="duel-plus text-xl font-light text-[#A8AEA9] shrink-0">+</span>
-              </summary>
-              <div class="pb-5 text-[14px] text-[#C8CDC9] space-y-2.5 leading-relaxed">
-                <p><strong class="text-white">8.1. Обов’язкове спорядження:</strong> Короповий мат-люлька або м’який мат із високими бортами, великий підсак із м’якою безузловою сіткою, антисептик для обробки проколів та ємність із водою для поливання риби. Класти рибу на землю/помост або брати сухою ганчіркою категорично заборонено.</p>
-                <p><strong class="text-white">8.2. Залікова риба:</strong> Короп (усі види), білий та чорний амур, карась, лин, лящ, осетер. Хижа риба (щука, судак, окунь, сом) і товстолоб у залік не приймаються.</p>
-                <p><strong class="text-white">8.3. Чисте підсікання та фінальний сигнал:</strong> Зараховується лише риба, підсічена в ротовій зоні (не далі заднього краю зябрових кришок). Риба, підсічена до сигналу фінішу (обов’язковий вигук «Риба!»), іде в залік, якщо заведена в підсак протягом <strong class="text-white">15 хвилин</strong> після закінчення часу.</p>
-              </div>
-            </details>
-
-            <!-- Розділ 9 -->
-            <details class="duel-rule">
-              <summary class="py-4 cursor-pointer flex items-center justify-between gap-4 text-left hover:text-white">
-                <span class="font-semibold text-[15.5px] text-white">Розділ 9. Система «Цифровий Суддя»: негайне зважування та відеофіксація</span>
-                <span class="duel-plus text-xl font-light text-[#A8AEA9] shrink-0">+</span>
-              </summary>
-              <div class="pb-5 text-[14px] text-[#C8CDC9] space-y-2.5 leading-relaxed">
-                <p><strong class="text-white">9.1. Спільна станція зважування:</strong> Рівно посередині між двома секторами встановлюються одні спільні перевірені електронні ваги, сумка-слінг для зважування на тринозі та два примірники паперового Протоколу дуелі.</p>
-                <p><strong class="text-white">9.2. Миттєве зважування:</strong> За базовим стандартом (і суворо обов’язково на всіх водоймах, де заборонені садки, а також для будь-якого амура та будь-якої риби від 3,0 кг) кожна риба важиться <strong class="text-white">одразу після піймання</strong> у присутності суперника. Робоче вудлище лежить на березі до випускання риби. Записується безперервне відео (5–10 с): риба в сумці, цифра на вагах та голос суперника <em>«Підтверджую, вага ...»</em>, після чого обидва ставлять підписи у двох протоколах і риба випускається. <em>(На водоймах із дрібним карасем/коропчуком до 3 кг, де садки дозволені, до старту за записом у протоколі можна погодити садок від 3 м до 25 кг із фінальним зважуванням на відео; риба 3+ кг та амур завжди важаться негайно).</em></p>
-                <p><strong class="text-white">9.3. Три обов’язкові звіти в чат пари:</strong> 1) перед стартом — спільне селфі на фоні секторів + геомітка водойми; 2) відео Big Fish матчу з номерною табличкою дуелянта (архів усіх зважувань зберігається в телефоні до затвердження раунду); 3) до 30 хв після фінішу — фото підписаного обома протоколу + коротке 15–30 с спільне відео з оголошенням рахунку.</p>
-              </div>
-            </details>
-
-            <!-- Розділ 10 -->
-            <details class="duel-rule">
-              <summary class="py-4 cursor-pointer flex items-center justify-between gap-4 text-left hover:text-white">
-                <span class="font-semibold text-[15.5px] text-white">Розділ 10. Переможець, Овертайм «Золота риба» та «Флет-пенальті на 50 м»</span>
-                <span class="duel-plus text-xl font-light text-[#A8AEA9] shrink-0">+</span>
-              </summary>
-              <div class="pb-5 text-[14px] text-[#C8CDC9] space-y-2.5 leading-relaxed">
-                <p><strong class="text-white">10.1. Основний критерій:</strong> Перемагає спортсмен із більшою сумарною вагою залікової риби (у грамах).</p>
-                <p><strong class="text-white">10.2. Нічия при однаковій вазі:</strong> Овертайм <strong class="text-white">60 хвилин</strong> за правилом «Золота риба» (хто першим підсік і завів залікову рибу в підсак — переміг). Якщо за 60 хв улову немає — перемагає автор найбільшої риби основного часу (Big Fish матчу).</p>
-                <p><strong class="text-white">10.3. Нульова нічия (0 : 0):</strong> Овертайм 60 хвилин до першої риби. Якщо рахунок залишився 0:0 і перегравання до кінця раунду неможливе — проводиться спортивна серія <strong class="text-white">«Флет-пенальті на точність»</strong> під безперервне відео: на дистанції 50 м (по мірних кілочках) ставиться мішень діаметром 1,20 м (обруч / голова коропового підсака), кожен виконує по черзі 5 закидів порожньою флет-годівницею без гачка. Хто точніший — виходить у наступний етап.</p>
-              </div>
-            </details>
-
-            <!-- Розділ 11 -->
-            <details class="duel-rule">
-              <summary class="py-4 cursor-pointer flex items-center justify-between gap-4 text-left hover:text-white">
-                <span class="font-semibold text-[15.5px] text-white">Розділ 11. Очний Гранд-Фінал Чотирьох на Озері BOUNTY та нагородження</span>
-                <span class="duel-plus text-xl font-light text-[#A8AEA9] shrink-0">+</span>
-              </summary>
-              <div class="pb-5 text-[14px] text-[#C8CDC9] space-y-2.5 leading-relaxed">
-                <p><strong class="text-white">11.1. Арена Гранд-Фіналу:</strong> Чотири переможці чвертьфіналів (1/4 фіналу) з’їжджаються на вікенд (Субота — Неділя) на спортивну водойму <strong class="text-white">«Озеро BOUNTY»</strong> (Львівська обл., с. Воля-Старицька, заїзд через Шкло — 40 км від Львова). Сектори надає Організатор, працюють офіційні судді та знімальна група. Діють правила Озера BOUNTY: виключно безбороді гачки, основна моножилка від 0,25 мм, дистанція до 110 м та негайне зважування у фірмовій колисці водойми.</p>
-                <p><strong class="text-white">11.2. Програма фінального вікенду:</strong> Субота — сліпе жеребкування пар і секторів та два паралельні Півфінали 1 на 1 (6 годин). Неділя — <strong class="text-white">Головний Фінал 1 на 1</strong> за Кубок Чемпіона України та паралельний <strong class="text-white">Бронзовий Фінал 1 на 1</strong> за 3-тє призове місце.</p>
-                <p><strong class="text-white">11.3. Призові номінації:</strong> 1 місце (Чемпіон турніру — Кубок, грошовий приз та бокс BOUNTY), 2 місце, 3 місце, 4 місце (фіналіст Final Four), а також спецномінації всього сезону (включно з етапами з 1/32 фіналу): <strong class="text-white">«Big Fish Сезону»</strong>, <strong class="text-white">«Рекорд Ваги Дуелі»</strong> та <strong class="text-white">«Найкраще відео дуелі»</strong>.</p>
-              </div>
-            </details>
-
-            <!-- Розділ 12 -->
-            <details class="duel-rule">
-              <summary class="py-4 cursor-pointer flex items-center justify-between gap-4 text-left hover:text-white">
-                <span class="font-semibold text-[15.5px] text-white">Розділ 12. Безпека (воєнний стан), система Lucky Loser та Fair Play</span>
-                <span class="duel-plus text-xl font-light text-[#A8AEA9] shrink-0">+</span>
-              </summary>
-              <div class="pb-5 text-[14px] text-[#C8CDC9] space-y-2.5 leading-relaxed">
-                <p><strong class="text-white">12.1. Воєнна безпека:</strong> У разі безпосередньої загрози над водоймою (робота ППО, вибухи поблизу, вимога адміністрації водойми перейти в укриття) дуель ставиться на паузу з вимотуванням снастей. Якщо продовжити неможливо, але відіграно ≥3 годин (50%+ часу) — рахунок затверджується; якщо менше 3 годин — матч переноситься за погодженням із Головним суддею.</p>
-                <p><strong class="text-white">12.2. Прозора заміна (Lucky Loser):</strong> Якщо переможець знімається з наступного раунду через поважний форс-мажор (виклик на військову службу, госпіталізація), його замінює спортсмен, який поступився у щойно завершеному раунді з найменшим відсотковим відставанням у вазі від свого суперника (з урахуванням географічної можливості провести дуель; не більше одного разу за турнір).</p>
-                <p><strong class="text-white">12.3. Протести та чесна гра:</strong> Протести з фото/відео подаються в чат пари до 30 хвилин після фінішу і розглядаються Головним суддею за 24 години. Вживання алкоголю під час дуелі, підробка ваги чи договірний матч караються негайною дискваліфікацією та баном у турнірах серії.</p>
-              </div>
-            </details>
-          </div>
-        </div>
-
-        <!-- Фінальна смуга подачі заявки під регламентом -->
-        <div class="p-6 sm:p-8 bg-[#191F1C] border border-[#28302C] flex flex-col md:flex-row md:items-center justify-between gap-6">
+      <!-- БІЛИЙ ДОКУМЕНТ РЕГЛАМЕНТУ (УСІ 12 РОЗДІЛІВ ВІДКРИТІ ОДРАЗУ, КРУПНИЙ ЧОРНИЙ ТЕКСТ 16.5PX НА БІЛОМУ ФОНІ) -->
+      <div class="mt-10 bg-white border border-[#D5CFC3] shadow-sm p-5 sm:p-9 lg:p-12">
+        <div class="flex flex-wrap items-center justify-between gap-4 pb-6 border-b-2 border-[#141615]">
           <div>
-            <div class="text-[12.5px] font-semibold text-[#E06C75]">Реєстрація учасників · Сітка 64 спортсмени · Внесок 1 000 грн</div>
-            <div class="font-editorial text-2xl sm:text-3xl text-white mt-1">Готові вийти на дуель один на один?</div>
-            <div class="text-[13.5px] text-[#A8AEA9] mt-1">Заповніть коротку заявку — система підбере найближчого до Вас суперника після закриття реєстрації.</div>
+            <h3 class="font-editorial text-3xl sm:text-4xl text-[#141615] font-medium">Повний офіційний регламент (Розділи 1–12)</h3>
+            <p class="text-[14.5px] text-[#4A4740] mt-1">Усі розділи розгорнуті на білому аркуші для зручного читання (натисніть на назву розділу, щоб згорнути його)</p>
           </div>
-          <div class="flex flex-wrap items-center gap-4 shrink-0">
-            <button onclick="openDuelSignupModal()" class="px-6 py-3.5 bg-[#C41E2A] hover:bg-[#A61722] text-white text-[12.5px] font-semibold tracking-[0.08em] uppercase transition whitespace-nowrap">
+          <button type="button" onclick="toggleAllDuelRules(this)" data-expanded="true" class="px-4 py-2.5 bg-[#F7F5F0] border border-[#BDB5A6] hover:border-[#141615] text-[13px] font-semibold text-[#141615] transition">
+            Згорнути всі розділи
+          </button>
+        </div>
+
+        <div id="duel-rules-accordion" class="divide-y divide-[#E5E0D5]">
+          <!-- Розділ 1 -->
+          <details class="duel-rule py-2" open>
+            <summary class="py-4 cursor-pointer flex items-center justify-between gap-4 text-left">
+              <span class="font-bold text-[18px] sm:text-[19px] text-[#141615]"><span class="text-[#C41E2A] mr-1.5">Розділ 1.</span> Загальна концепція та географічний підбір пар</span>
+              <span class="duel-plus text-2xl font-normal text-[#4A4740] shrink-0">+</span>
+            </summary>
+            <div class="pb-5 text-[16px] sm:text-[16.5px] text-[#1F2321] space-y-3 leading-[1.72] max-w-[960px]">
+              <p><strong>1.1. Формат змагань:</strong> Індивідуальний кубковий турнір на виліт (плей-оф) у форматі прямих дуелей 1 на 1 з лову риби методом Flat Method Feeder за принципом «Піймав — Відпусти» (Catch &amp; Release).</p>
+              <p><strong>1.2. Географічний підбір без прив’язки до меж областей:</strong> Турнірна сітка (64 учасники, або кратно 32 / 64 / 128) не має штучних обласних квот, оскільки в різних регіонах кількість спортсменів різна. Після завершення реєстрації система автоматично формує пари 1 на 1 за географічною близькістю місця проживання учасників — так, щоб суперники жили якомога ближче один до одного.</p>
+              <p><strong>1.3. Просування по сітці:</strong> У кожному наступному раунді (1/32 → 1/16 → 1/8 → 1/4 фіналу) переможці знову зводяться в пари за принципом найменшої відстані між ними, щоб провести дуель на найближчій зручній для обох учасників водоймі. Чотири переможці 1/4 фіналу виходять до очного Гранд-Фіналу Чотирьох на Озері BOUNTY.</p>
+            </div>
+          </details>
+
+          <!-- Розділ 2 -->
+          <details class="duel-rule py-2" open>
+            <summary class="py-4 cursor-pointer flex items-center justify-between gap-4 text-left">
+              <span class="font-bold text-[18px] sm:text-[19px] text-[#141615]"><span class="text-[#C41E2A] mr-1.5">Розділ 2.</span> Реєстрація та стартовий внесок (1 000 грн)</span>
+              <span class="duel-plus text-2xl font-normal text-[#4A4740] shrink-0">+</span>
+            </summary>
+            <div class="pb-5 text-[16px] sm:text-[16.5px] text-[#1F2321] space-y-3 leading-[1.72] max-w-[960px]">
+              <p><strong>2.1. Дані для реєстрації:</strong> Для участі спортсмен заповнює заявку, вказуючи своє прізвище та ім’я, номер телефону (з активним Telegram), місто / населений пункт проживання та 1–2 спортивні комерційні водойми, які він пропонує для проведення дуелей.</p>
+              <p><strong>2.2. Вікові вимоги:</strong> До участі допускаються спортсмени віком від 18 років, а також юніори 14–17 років за умови постійної присутності на водоймі повнолітнього опікуна протягом усієї дуелі.</p>
+              <p><strong>2.3. Реєстраційний внесок:</strong> Одноразовий внесок на весь турнір становить <strong>1 000 грн</strong> з учасника. Внесок сплачується один раз перед стартом турнірної сітки. Після формування сітки 1/32 фіналу внесок не повертається.</p>
+              <p><strong>2.4. Атрибутика:</strong> Кожен зареєстрований учасник отримує іменний номерний бейдж-табличку дуелянта для обов’язкової фото- та відеофіксації трофеїв.</p>
+            </div>
+          </details>
+
+          <!-- Розділ 3 -->
+          <details class="duel-rule py-2" open>
+            <summary class="py-4 cursor-pointer flex items-center justify-between gap-4 text-left">
+              <span class="font-bold text-[18px] sm:text-[19px] text-[#141615]"><span class="text-[#C41E2A] mr-1.5">Розділ 3.</span> Вибір зручної водойми, оплата 50/50 та узгодження дати</span>
+              <span class="duel-plus text-2xl font-normal text-[#4A4740] shrink-0">+</span>
+            </summary>
+            <div class="pb-5 text-[16px] sm:text-[16.5px] text-[#1F2321] space-y-3 leading-[1.72] max-w-[960px]">
+              <p><strong>3.1. Офіційний чат пари:</strong> Після оголошення пар Організатор створює в Telegram індивідуальний чат матчу: <em>Учасник А + Учасник Б + Координатор турніру</em>. Усні домовленості поза цим чатом офіційної сили не мають.</p>
+              <p><strong>3.2. Вибір водойми:</strong> Дуелі проводяться на спортивних або комерційних водоймах України з наявністю цільової мирної риби (короп, амур, карась, лящ). Водойма підбирається так, щоб розташування та доїзд були максимально зручними для обох учасників з урахуванням наявних водойм у їхніх або сусідніх областях. За взаємною згодою пара може обрати будь-яку комерційну водойму, повідомивши про це Координатора в чаті.</p>
+              <p><strong>3.3. Відкритий жереб водойми в чаті пари:</strong> Якщо протягом 48 годин учасники не узгодили водойму самостійно, між двома запропонованими зручними водоймами Координатор проводить відкрите жеребкування прямо в Telegram-чаті пари за допомогою вбудованого системного кубика Telegram (випадкове число від 1 до 6 генерує сервер Telegram, що унеможливлює будь-яке втручання): Координатор фіксує повідомленням умову <em>«1, 2, 3 — Водойма А; 4, 5, 6 — Водойма Б»</em> і кидає в чат системний кубик. Результат є остаточним.</p>
+              <p><strong>3.4. Узгодження дати та «Дефолтна неділя»:</strong> У перші 48 годин один учасник пропонує щонайменше 3 дати в межах 14-денного вікна раунду (мінімум 2 з них — вихідні), а суперник обирає одну або пропонує зустрічні. Якщо за 96 годин дату не узгоджено — автоматично призначається <strong>«Дефолтний день раунду»: остання неділя етапу</strong> (прибуття о 06:30, підготовка 07:00–08:00, лов 08:00–14:00). Неявка без підтвердженого форс-мажору — технічна поразка (0:1), а дисциплінований учасник проходить далі.</p>
+              <p><strong>3.5. Оплата секторів:</strong> На етапах 1/32–1/4 фіналу кожен учасник оплачує свій сектор самостійно (50/50) за тарифами обраної водойми. На Гранд-Фіналі Чотирьох на Озері BOUNTY сектори повністю надає Організатор.</p>
+            </div>
+          </details>
+
+          <!-- Розділ 4 -->
+          <details class="duel-rule py-2" open>
+            <summary class="py-4 cursor-pointer flex items-center justify-between gap-4 text-left">
+              <span class="font-bold text-[18px] sm:text-[19px] text-[#141615]"><span class="text-[#C41E2A] mr-1.5">Розділ 4.</span> Жереб секторів («Ти ділиш — я вибираю») та заборона тренувань</span>
+              <span class="duel-plus text-2xl font-normal text-[#4A4740] shrink-0">+</span>
+            </summary>
+            <div class="pb-5 text-[16px] sm:text-[16.5px] text-[#1F2321] space-y-3 leading-[1.72] max-w-[960px]">
+              <p><strong>4.1. Заборона тренувань і загодовування:</strong> З моменту затвердження водойми в чаті пари і до дня дуелі обом учасникам (та третім особам у їхніх інтересах) суворо заборонено рибалити, тренуватися або підгодовувати сектори на цій водоймі.</p>
+              <p><strong>4.2. Рівноцінна пара секторів:</strong> Обираються два сусідні рівноцінні сектори на рівній ділянці берега з відстанню між місцями лову від <strong>12 до 30 метрів</strong>. Крайні кутові сектори та сектори впритул до дамби/межі водойми виключаються (якщо є інші вільні пари секторів).</p>
+              <p><strong>4.3. Чесний вибір місця:</strong> Перед входом у сектори підкидається монетка. Переможець монетки обирає одне з двох прав: <em>а)</em> назвати пару сусідніх вільних секторів — тоді суперник сам обирає, в який із них сісти (лівий чи правий); або <em>б)</em> віддати вибір пари секторів супернику, а собі залишити вибір лівого чи правого сектора.</p>
+              <p><strong>4.4. Межі сектора та глядачі:</strong> Закидання, годування та виведення риби — суворо в межах свого сектора перпендикулярно до берега. У секторі дозволена присутність не більше однієї сторонньої особи без права будь-якої фізичної допомоги (дозволена лише допомога зі зйомкою відео під час зважування).</p>
+            </div>
+          </details>
+
+          <!-- Розділ 5 -->
+          <details class="duel-rule py-2" open>
+            <summary class="py-4 cursor-pointer flex items-center justify-between gap-4 text-left">
+              <span class="font-bold text-[18px] sm:text-[19px] text-[#141615]"><span class="text-[#C41E2A] mr-1.5">Розділ 5.</span> Регламент часу поєдинку та промір дна</span>
+              <span class="duel-plus text-2xl font-normal text-[#4A4740] shrink-0">+</span>
+            </summary>
+            <div class="pb-5 text-[16px] sm:text-[16.5px] text-[#1F2321] space-y-3 leading-[1.72] max-w-[960px]">
+              <p><strong>5.1. Таймінг дуелі (світловий день):</strong> <strong>60 хвилин</strong> (за взаємною згодою до старту — до 90 хв) на підготовку місця, замішування корму та промір дна виключно маркерним грузиком (без корму й без маркерного поплавка під час туру) → <strong>6 годин 00 хвилин</strong> чистого часу лову (за короткого світлового дня восени/навесні за рішенням Координатора на весь раунд — 5 годин) → до 30 хвилин на підписання протоколу та відправку звіту.</p>
+              <p><strong>5.2. Дотримання комендантської години:</strong> Старт призначається так, щоб дуель разом зі зборами гарантовано завершилася не пізніше ніж за 3 години до початку комендантської години у відповідній області.</p>
+            </div>
+          </details>
+
+          <!-- Розділ 6 -->
+          <details class="duel-rule py-2" open>
+            <summary class="py-4 cursor-pointer flex items-center justify-between gap-4 text-left">
+              <span class="font-bold text-[18px] sm:text-[19px] text-[#141615]"><span class="text-[#C41E2A] mr-1.5">Розділ 6.</span> Вимоги до снастей та монтажу (Чистий Flat Method Feeder)</span>
+              <span class="duel-plus text-2xl font-normal text-[#4A4740] shrink-0">+</span>
+            </summary>
+            <div class="pb-5 text-[16px] sm:text-[16.5px] text-[#1F2321] space-y-3 leading-[1.72] max-w-[960px]">
+              <p><strong>6.1. Одне робоче вудлище:</strong> Одночасно у воді — лише <strong>одне (1) фідерне або пікерне вудлище</strong> довжиною до 4,30 м (14 ft) із гнучкою вершинкою (квівертипом) як єдиним сигналізатором клювання. Електронні сигналізатори, свінгери, поплавки та дзвіночки заборонені. Кількість запасних вудлищ на березі не обмежена.</p>
+              <p><strong>6.2. Годівниця In-line:</strong> Дозволені виключно відкриті плоскі методні годівниці (Flat Method Feeder) у безпечному ковзному монтажі <strong>In-line</strong> без верхніх стопорів (при обриві риба вільно звільняється від годівниці). Класичні сітчасті кошики, пружини, грузила-«бомби» та поплавкові оснастки заборонені.</p>
+              <p><strong>6.3. Жилка, шок-лідер та повідець:</strong> Основна волосінь — моножилка (плетений шнур як основна волосінь заборонений). Для силових дальніх закидів дозволений конусний моно або плетений шок-лідер до 10 м (якщо це дозволено правилами водойми) та безпечний лідкор без свинцевого осердя. Матеріал повідця — м’який плетений повідцевий матеріал або моножилка.</p>
+              <p><strong>6.4. Виключно безбороді гачки та волосяний монтаж:</strong> На всіх етапах турніру дозволяється лише <strong>один одинарний безбородий гачок</strong> (використання гачків із борідкою або мікроборідкою суворо заборонено). Насадка кріпиться <strong>виключно на волосяному монтажі</strong> (волос, багнет/штекер, силіконове кільце); насаджування на жало гачка заборонено.</p>
+            </div>
+          </details>
+
+          <!-- Розділ 7 -->
+          <details class="duel-rule py-2" open>
+            <summary class="py-4 cursor-pointer flex items-center justify-between gap-4 text-left">
+              <span class="font-bold text-[18px] sm:text-[19px] text-[#141615]"><span class="text-[#C41E2A] mr-1.5">Розділ 7.</span> Підгодовування та насадки (Стандарт «ONLY FLAT»)</span>
+              <span class="duel-plus text-2xl font-normal text-[#4A4740] shrink-0">+</span>
+            </summary>
+            <div class="pb-5 text-[16px] sm:text-[16.5px] text-[#1F2321] space-y-3 leading-[1.72] max-w-[960px]">
+              <p><strong>7.1. Годування тільки флет-годівницею:</strong> Протягом усієї дуелі подача корму у воду здійснюється виключно робочою флет-годівницею на робочому вудлищі (об’єм корму не обмежується). <strong>Спомби, ракети, сподові вудлища, кобри, рогатки, закидання куль рукою, ПВА-сітки/пакети/нитки, кораблики та дрони — суворо заборонені.</strong></p>
+              <p><strong>7.2. Заборона ехолотів:</strong> Будь-які ехолоти (зокрема Deeper), підводні камери та маркерні поплавки у воді заборонені як під час підготовки, так і під час туру.</p>
+              <p><strong>7.3. Насадки та прикормка:</strong> Дозволені метод-мікси, стік-мікси, пелетс, ліквіди, вафтерси, поп-апи, бойли, зернові та штучні насадки. <strong>Повністю заборонені живі й тваринні компоненти</strong> (опариш, пінка, мотиль, хробак, кастер, живець, філе риби) як на гачку, так і в кормі.</p>
+            </div>
+          </details>
+
+          <!-- Розділ 8 -->
+          <details class="duel-rule py-2" open>
+            <summary class="py-4 cursor-pointer flex items-center justify-between gap-4 text-left">
+              <span class="font-bold text-[18px] sm:text-[19px] text-[#141615]"><span class="text-[#C41E2A] mr-1.5">Розділ 8.</span> Безпека риби та залікові види</span>
+              <span class="duel-plus text-2xl font-normal text-[#4A4740] shrink-0">+</span>
+            </summary>
+            <div class="pb-5 text-[16px] sm:text-[16.5px] text-[#1F2321] space-y-3 leading-[1.72] max-w-[960px]">
+              <p><strong>8.1. Обов’язкове спорядження:</strong> Короповий мат-люлька або м’який мат із високими бортами, великий підсак із м’якою безузловою сіткою, антисептик для обробки проколів та ємність із водою для поливання риби. Класти рибу на землю/помост або брати сухою ганчіркою категорично заборонено.</p>
+              <p><strong>8.2. Залікова риба:</strong> Короп (усі види), білий та чорний амур, карась, лин, лящ, осетер. Хижа риба (щука, судак, окунь, сом) і товстолоб у залік не приймаються.</p>
+              <p><strong>8.3. Чисте підсікання та фінальний сигнал:</strong> Зараховується лише риба, підсічена в ротовій зоні (не далі заднього краю зябрових кришок). Риба, підсічена до сигналу фінішу (обов’язковий вигук «Риба!»), іде в залік, якщо заведена в підсак протягом <strong>15 хвилин</strong> після закінчення часу.</p>
+            </div>
+          </details>
+
+          <!-- Розділ 9 -->
+          <details class="duel-rule py-2" open>
+            <summary class="py-4 cursor-pointer flex items-center justify-between gap-4 text-left">
+              <span class="font-bold text-[18px] sm:text-[19px] text-[#141615]"><span class="text-[#C41E2A] mr-1.5">Розділ 9.</span> Система «Цифровий Суддя»: негайне зважування та відеофіксація</span>
+              <span class="duel-plus text-2xl font-normal text-[#4A4740] shrink-0">+</span>
+            </summary>
+            <div class="pb-5 text-[16px] sm:text-[16.5px] text-[#1F2321] space-y-3 leading-[1.72] max-w-[960px]">
+              <p><strong>9.1. Спільна станція зважування:</strong> Рівно посередині між двома секторами встановлюються одні спільні перевірені електронні ваги, сумка-слінг для зважування на тринозі та два примірники паперового Протоколу дуелі.</p>
+              <p><strong>9.2. Миттєве зважування:</strong> За базовим стандартом (і суворо обов’язково на всіх водоймах, де заборонені садки, а також для будь-якого амура та будь-якої риби від 3,0 кг) кожна риба важиться <strong>одразу після піймання</strong> у присутності суперника. Робоче вудлище лежить на березі до випускання риби. Записується безперервне відео (5–10 с): риба в сумці, цифра на вагах та голос суперника <em>«Підтверджую, вага ...»</em>, після чого обидва ставлять підписи у двох протоколах і риба випускається. <em>(На водоймах із дрібним карасем/коропчуком до 3 кг, де садки дозволені, до старту за записом у протоколі можна погодити садок від 3 м до 25 кг із фінальним зважуванням на відео; риба 3+ кг та амур завжди важаться негайно).</em></p>
+              <p><strong>9.3. Три обов’язкові звіти в чат пари:</strong> 1) перед стартом — спільне селфі на фоні секторів + геомітка водойми; 2) відео Big Fish матчу з номерною табличкою дуелянта (архів усіх зважувань зберігається в телефоні до затвердження раунду); 3) до 30 хв після фінішу — фото підписаного обома протоколу + коротке 15–30 с спільне відео з оголошенням рахунку.</p>
+            </div>
+          </details>
+
+          <!-- Розділ 10 -->
+          <details class="duel-rule py-2" open>
+            <summary class="py-4 cursor-pointer flex items-center justify-between gap-4 text-left">
+              <span class="font-bold text-[18px] sm:text-[19px] text-[#141615]"><span class="text-[#C41E2A] mr-1.5">Розділ 10.</span> Переможець, Овертайм «Золота риба» та «Флет-пенальті на 50 м»</span>
+              <span class="duel-plus text-2xl font-normal text-[#4A4740] shrink-0">+</span>
+            </summary>
+            <div class="pb-5 text-[16px] sm:text-[16.5px] text-[#1F2321] space-y-3 leading-[1.72] max-w-[960px]">
+              <p><strong>10.1. Основний критерій:</strong> Перемагає спортсмен із більшою сумарною вагою залікової риби (у грамах).</p>
+              <p><strong>10.2. Нічия при однаковій вазі:</strong> Овертайм <strong>60 хвилин</strong> за правилом «Золота риба» (хто першим підсік і завів залікову рибу в підсак — переміг). Якщо за 60 хв улову немає — перемагає автор найбільшої риби основного часу (Big Fish матчу).</p>
+              <p><strong>10.3. Нульова нічия (0 : 0):</strong> Овертайм 60 хвилин до першої риби. Якщо рахунок залишився 0:0 і перегравання до кінця раунду неможливе — проводиться спортивна серія <strong>«Флет-пенальті на точність»</strong> під безперервне відео: на дистанції 50 м (по мірних кілочках) ставиться мішень діаметром 1,20 м (обруч / голова коропового підсака), кожен виконує по черзі 5 закидів порожньою флет-годівницею без гачка. Хто точніший — виходить у наступний етап.</p>
+            </div>
+          </details>
+
+          <!-- Розділ 11 -->
+          <details class="duel-rule py-2" open>
+            <summary class="py-4 cursor-pointer flex items-center justify-between gap-4 text-left">
+              <span class="font-bold text-[18px] sm:text-[19px] text-[#141615]"><span class="text-[#C41E2A] mr-1.5">Розділ 11.</span> Очний Гранд-Фінал Чотирьох на Озері BOUNTY та нагородження</span>
+              <span class="duel-plus text-2xl font-normal text-[#4A4740] shrink-0">+</span>
+            </summary>
+            <div class="pb-5 text-[16px] sm:text-[16.5px] text-[#1F2321] space-y-3 leading-[1.72] max-w-[960px]">
+              <p><strong>11.1. Арена Гранд-Фіналу:</strong> Чотири переможці чвертьфіналів (1/4 фіналу) з’їжджаються на вікенд (Субота — Неділя) на спортивну водойму <strong>«Озеро BOUNTY»</strong> (Львівська обл., с. Воля-Старицька, заїзд через Шкло — 40 км від Львова). Сектори надає Організатор, працюють офіційні судді та знімальна група. Діють правила Озера BOUNTY: виключно безбороді гачки, основна моножилка від 0,25 мм, дистанція до 110 м та негайне зважування у фірмовій колисці водойми.</p>
+              <p><strong>11.2. Програма фінального вікенду:</strong> Субота — сліпе жеребкування пар і секторів та два паралельні Півфінали 1 на 1 (6 годин). Неділя — <strong>Головний Фінал 1 на 1</strong> за Кубок Чемпіона України та паралельний <strong>Бронзовий Фінал 1 на 1</strong> за 3-тє призове місце.</p>
+              <p><strong>11.3. Призові номінації:</strong> 1 місце (Чемпіон турніру — Кубок, грошовий приз та бокс BOUNTY), 2 місце, 3 місце, 4 місце (фіналіст Final Four), а також спецномінації всього сезону (включно з етапами з 1/32 фіналу): <strong>«Big Fish Сезону»</strong>, <strong>«Рекорд Ваги Дуелі»</strong> та <strong>«Найкраще відео дуелі»</strong>.</p>
+            </div>
+          </details>
+
+          <!-- Розділ 12 -->
+          <details class="duel-rule py-2" open>
+            <summary class="py-4 cursor-pointer flex items-center justify-between gap-4 text-left">
+              <span class="font-bold text-[18px] sm:text-[19px] text-[#141615]"><span class="text-[#C41E2A] mr-1.5">Розділ 12.</span> Безпека (воєнний стан), система Lucky Loser та Fair Play</span>
+              <span class="duel-plus text-2xl font-normal text-[#4A4740] shrink-0">+</span>
+            </summary>
+            <div class="pb-5 text-[16px] sm:text-[16.5px] text-[#1F2321] space-y-3 leading-[1.72] max-w-[960px]">
+              <p><strong>12.1. Воєнна безпека:</strong> У разі безпосередньої загрози над водоймою (робота ППО, вибухи поблизу, вимога адміністрації водойми перейти в укриття) дуель ставиться на паузу з вимотуванням снастей. Якщо продовжити неможливо, але відіграно ≥3 годин (50%+ часу) — рахунок затверджується; якщо менше 3 годин — матч переноситься за погодженням із Головним суддею.</p>
+              <p><strong>12.2. Прозора заміна (Lucky Loser):</strong> Якщо переможець знімається з наступного раунду через поважний форс-мажор (виклик на військову службу, госпіталізація), його замінює спортсмен, який поступився у щойно завершеному раунді з найменшим відсотковим відставанням у вазі від свого суперника (з урахуванням географічної можливості провести дуель; не більше одного разу за турнір).</p>
+              <p><strong>12.3. Протести та чесна гра:</strong> Протести з фото/відео подаються в чат пари до 30 хвилин після фінішу і розглядаються Головним суддею за 24 години. Вживання алкоголю під час дуелі, підробка ваги чи договірний матч караються негайною дискваліфікацією та баном у турнірах серії.</p>
+            </div>
+          </details>
+        </div>
+
+        <!-- Нижня панель подачі заявки всередині білого листа -->
+        <div class="mt-8 pt-7 border-t-2 border-[#141615] flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+          <div>
+            <div class="font-bold text-[19px] text-[#141615]">Реєстрація на Всеукраїнський турнір «BOUNTY Один на Один»</div>
+            <div class="text-[14.5px] text-[#4A4740] mt-0.5">Одноразовий стартовий внесок: <strong>1 000 грн</strong> · Гранд-Фінал Чотирьох на Озері BOUNTY</div>
+          </div>
+          <div class="flex flex-wrap items-center gap-3 shrink-0">
+            <a href="bounty-1v1-reglament-2027.docx" download="Регламент BOUNTY Один на Один 2027.docx" class="px-5 py-3.5 border border-[#BDB5A6] hover:border-[#141615] text-[#141615] text-[13px] font-semibold tracking-[0.06em] uppercase transition whitespace-nowrap">
+              Завантажити Word ↓
+            </a>
+            <button onclick="openDuelSignupModal()" class="px-6 py-3.5 bg-[#C41E2A] hover:bg-[#A61722] text-white text-[13px] font-semibold tracking-[0.07em] uppercase transition whitespace-nowrap">
               Зареєструватися · 1 000 грн →
             </button>
           </div>
         </div>
       </div>
+
     </div>
   </section>
 
@@ -1588,7 +1574,7 @@
       <a href="#map-booking" onclick="document.getElementById('mobile-menu-dialog').close()">Карта 37 секторів</a>
       <a href="#cabins" onclick="document.getElementById('mobile-menu-dialog').close()">Будиночки та альтанки</a>
       <a href="#tournaments" onclick="document.getElementById('mobile-menu-dialog').close()">Турніри та Зал Слави</a>
-      <a href="#tournaments" onclick="document.getElementById('mobile-menu-dialog').close(); switchTourTab('duel1v1')" class="text-[#E06C75]">Флет-турнір «Один на Один»</a>
+      <a href="#duel1v1" onclick="document.getElementById('mobile-menu-dialog').close()" class="text-[#E06C75]">Флет-турнір «Один на Один»</a>
       <a href="#bait-shop" onclick="document.getElementById('mobile-menu-dialog').close()">Корм у сектор</a>
       <a href="#certificates" onclick="document.getElementById('mobile-menu-dialog').close()">Подарункові сертифікати</a>
       <a href="#route" onclick="document.getElementById('mobile-menu-dialog').close()">Маршрут через Шкло</a>
@@ -2024,15 +2010,16 @@
     }
 
     function switchTourTab(tab) {
-      ['hall', 'live', 'reg2027', 'duel1v1'].forEach(t => {
-        const panel = document.getElementById('tpanel-' + t);
-        const btn = document.getElementById('ttab-' + t);
-        if (!panel || !btn) return;
-        panel.classList.toggle('hidden', t !== tab);
-        const extra = (t === 'duel1v1') ? ' inline-flex items-center gap-2' : '';
-        btn.className = ((t === tab)
+      if (tab === 'duel1v1') {
+        const sec = document.getElementById('duel1v1');
+        if (sec) sec.scrollIntoView({ behavior: 'smooth' });
+        return;
+      }
+      ['hall', 'live', 'reg2027'].forEach(t => {
+        document.getElementById('tpanel-' + t).classList.toggle('hidden', t !== tab);
+        document.getElementById('ttab-' + t).className = (t === tab)
           ? 'pb-2.5 border-b-2 border-[#C41E2A] text-white'
-          : 'pb-2.5 border-b-2 border-transparent text-[#9FA5A0] hover:text-white') + extra;
+          : 'pb-2.5 border-b-2 border-transparent text-[#9FA5A0] hover:text-white';
       });
     }
 
@@ -2284,18 +2271,6 @@
     renderPins();
     renderSectorsList();
     recalcBooking();
-
-    function checkDuelDeepLink() {
-      const h = (window.location.hash || '').toLowerCase();
-      const q = new URLSearchParams(window.location.search).get('tab');
-      if (h === '#duel1v1' || h === '#1v1' || q === '1v1' || q === 'duel1v1') {
-        switchTourTab('duel1v1');
-        const sec = document.getElementById('tournaments');
-        if (sec) setTimeout(() => sec.scrollIntoView({ behavior: 'smooth' }), 120);
-      }
-    }
-    checkDuelDeepLink();
-    window.addEventListener('hashchange', checkDuelDeepLink);
   </script>
 </body>
 </html>
